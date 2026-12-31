@@ -1,0 +1,27 @@
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local Data & Generated Artifacts
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.parquet
+data/processed/*.csv
+reports/*.pdf
+!reports/HCL_Project_Report_Amaan_Raza.pdf
+reports/*.csv
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

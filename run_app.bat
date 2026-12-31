@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Starting Ride-Hailing and Taxi Trip Analysis...
+echo Opening http://localhost:8501 in your browser...
+".venv\Scripts\python.exe" -m streamlit run app.py --server.port 8501
+pause
