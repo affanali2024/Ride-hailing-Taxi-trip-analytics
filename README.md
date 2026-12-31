@@ -164,6 +164,5 @@ All 16 live screenshots captured from the running Streamlit application are stor
 - `assets/09_business_insights.png` — Automated Business Insights
 - `assets/10_report_generator.png` — Automated PDF & CSV Report Generator
 
-Compiled academic submission reports (with embedded screenshots) are available in `reports/`:
-- `reports/HCL_Project_Report_Amaan_Raza.docx` (editable Word format)
-- `reports/HCL_Project_Report_Amaan_Raza.pdf` (PDF summary with screenshots)
+
+
